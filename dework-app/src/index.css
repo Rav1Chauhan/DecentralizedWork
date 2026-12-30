@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap');
+:root{color-scheme:light;--bg:#e8eeec;--card:#fff;--ink:#14263f;--mute:#55657a;--line:#b9c6c6;--go:#0b6b57;--on:#fff;--warn:#9a4b00}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1a29;--card:#18263a;--ink:#e6eef2;--mute:#9fb0c0;--line:#35485e;--go:#52c7a8;--on:#0f1a29;--warn:#f0ab5c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Bricolage Grotesque',system-ui,sans-serif}
+main{max-width:44rem;margin:auto;padding:1.25rem 1.25rem 6rem}
+header,.row,nav{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+header,.between{justify-content:space-between}
+h1{font-size:2.6rem;font-weight:800;margin:0}
+h2,h3{margin:.3rem 0}
+.warn{color:var(--warn)}
+.mute{color:var(--mute);font-size:.9rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem;margin:1rem 0;overflow-wrap:anywhere}
+.job{border-left:8px solid var(--go)}
+.price{font-size:1.7rem;font-weight:800}
+.chip{border:1px solid var(--line);border-radius:99px;padding:.15rem .7rem;font-size:.9rem}
+.Open{color:var(--go);border-color:var(--go)}
+.Hired{color:var(--warn);border-color:var(--warn)}
+form{display:grid;gap:.7rem}
+label{display:grid;gap:.2rem;font-weight:600}
+input,select,button{font:inherit;padding:.55rem .8rem;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+button{background:var(--go);border-color:var(--go);color:var(--on);font-weight:600;cursor:pointer;justify-self:start}
+button:disabled{opacity:.5;cursor:default}
+button.quiet,nav button[aria-pressed=false]{background:transparent;color:var(--go)}
+.row{margin-top:.6rem}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+.toast{position:fixed;left:1rem;right:1rem;bottom:1rem;max-width:42rem;margin:auto;background:var(--ink);color:var(--bg);padding:.8rem 1rem;border-radius:8px;overflow-wrap:anywhere}
+.toast a{color:inherit}
+.bad{border-left:8px solid var(--warn)}
